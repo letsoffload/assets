@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.824 line:72% position:50% align:center size:90%
+Your scheduling system may keep
+sending a load your team deleted.
+
+00:00:03.904 --> 00:00:05.727 line:72% position:50% align:center size:90%
+Here is how Offload handles it.
+
+00:00:06.402 --> 00:00:09.460 line:72% position:50% align:center size:90%
+Start on Jobs, and open the
+menu beside Add project.
+
+00:00:10.333 --> 00:00:11.533 line:72% position:50% align:center size:90%
+Choose Bulk import.
+
+00:00:12.349 --> 00:00:15.232 line:72% position:50% align:center size:90%
+Upload the jobs file from
+your scheduling system.
+
+00:00:15.312 --> 00:00:17.723 line:72% position:50% align:center size:90%
+Offload matches each column in your file.
+
+00:00:18.444 --> 00:00:22.209 line:72% position:50% align:center size:90%
+Select Continue to review. Every
+load in the file is marked new.
+
+00:00:23.015 --> 00:00:25.486 line:72% position:50% align:center size:90%
+Select Save. Offload asks you to confirm.
+
+00:00:26.388 --> 00:00:27.588 line:72% position:50% align:center size:90%
+Check both boxes.
+
+00:00:28.382 --> 00:00:31.558 line:20% position:50% align:center size:90%
+The second box says a save
+cannot be undone from here.
+
+00:00:32.195 --> 00:00:35.136 line:72% position:50% align:center size:90%
+Confirm, and the three
+loads are added to the job.
+
+00:00:35.717 --> 00:00:37.776 line:72% position:50% align:center size:90%
+Select All done to go back to Jobs.
+
+00:00:38.595 --> 00:00:39.795 line:72% position:50% align:center size:90%
+Open the job.
+
+00:00:40.456 --> 00:00:42.985 line:72% position:50% align:center size:90%
+Open Loads. All three
+loads are on the job.
+
+00:00:43.801 --> 00:00:47.742 line:72% position:50% align:center size:90%
+Say load two moved to an additional
+dispatch. Your team deletes it.
+
+00:00:48.381 --> 00:00:49.792 line:72% position:50% align:center size:90%
+Then choose Delete load.
+
+00:00:50.477 --> 00:00:51.677 line:72% position:50% align:center size:90%
+Confirm.
+
+00:00:52.015 --> 00:00:53.838 line:72% position:50% align:center size:90%
+That load is gone from the job.
+
+00:00:54.382 --> 00:00:55.582 line:72% position:50% align:center size:90%
+Go back to Jobs.
+
+00:00:56.873 --> 00:00:59.520 line:72% position:50% align:center size:90%
+Your scheduling system
+still lists that load.
+
+00:00:59.663 --> 00:01:02.722 line:72% position:50% align:center size:90%
+When its next file comes
+in, import it the same way.
+
+00:01:03.476 --> 00:01:04.676 line:72% position:50% align:center size:90%
+Choose Bulk import.
+
+00:01:05.451 --> 00:01:09.157 line:72% position:50% align:center size:90%
+This file still lists the deleted
+load, and it adds a new load.
+
+00:01:09.669 --> 00:01:14.371 line:72% position:50% align:center size:90%
+Continue to review. Load two shows
+Deleted in Offload, so it stays deleted.
+
+00:01:15.314 --> 00:01:16.514 line:72% position:50% align:center size:90%
+Select Save.
+
+00:01:16.989 --> 00:01:18.342 line:72% position:50% align:center size:90%
+Check both boxes again.
+
+00:01:19.233 --> 00:01:20.433 line:72% position:50% align:center size:90%
+Then confirm.
+
+00:01:21.039 --> 00:01:22.627 line:72% position:50% align:center size:90%
+Only the new load is added.
+
+00:01:23.250 --> 00:01:27.427 line:72% position:50% align:center size:90%
+The results say one row was for a
+deleted load, so it was left deleted.
+
+00:01:28.246 --> 00:01:29.446 line:72% position:50% align:center size:90%
+Select All done.
+
+00:01:30.226 --> 00:01:31.426 line:72% position:50% align:center size:90%
+Open the job again.
+
+00:01:32.376 --> 00:01:36.787 line:72% position:50% align:center size:90%
+The other loads are here, plus the new
+one. The deleted load stays deleted.
+
+00:01:37.505 --> 00:01:41.564 line:72% position:50% align:center size:90%
+To bring a deleted load back, add
+it again with the same load number.
+
+00:01:41.644 --> 00:01:43.173 line:72% position:50% align:center size:90%
+The next file fills it in.
